@@ -89,6 +89,9 @@ Environment variables (all optional): `MARKET_SOURCE` (`live` default,
 - The FastAPI backend is **not deployed** — it runs locally only. The
   deployed frontend fetches CoinGecko directly from the browser and falls
   back to the bundled snapshot; it does not call this backend.
+- Deployment & rollout plan (environments, deploy paths, interfaces and
+  data contracts, failure modes, rollout steps, rollback, and what is not
+  yet in place): [docs/ROLLOUT-PLAN.md](docs/ROLLOUT-PLAN.md).
 - "Liquidity" here is 24h volume / market cap — a turnover proxy, not
   order-book depth, bid–ask spread, or slippage.
 - CoinGecko's free public API is rate-limited (roughly 10–30 calls/minute)
